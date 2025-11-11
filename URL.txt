@@ -1,0 +1,16 @@
+http://localhost:87/api/movimiento/modificar/1
+
+{
+    "idArticulo": 2,
+    "tipoMovimiento": "nose",
+    "cantidad": 5,
+    "estado": 1
+}
+
+
+http://localhost:86/api/articulo/agregar
+
+{
+    "nombre": "nose",
+    "precio": 5
+}
